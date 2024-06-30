@@ -1,6 +1,6 @@
 # Table of Contents
 
 * Design
-  * Cartography
+  * [Cartography](https://github.com/FiniteMonkeys/frontier/wiki/Cartography)
   * Technologies and Levels
   * Vessels
