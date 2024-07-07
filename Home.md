@@ -4,4 +4,4 @@
   * [Cartography](https://github.com/FiniteMonkeys/frontier/wiki/Cartography)
   * Economy
   * Technologies and Levels
-  * Vessels
+  * [Vessels](https://github.com/FiniteMonkeys/frontier/wiki/Vessels)
